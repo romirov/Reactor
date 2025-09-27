@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: Reactor
+  r2dbc:
+    url: r2dbc:postgresql://user:password@localhost:5432/mydatabase
+    username: user
+    password: password
